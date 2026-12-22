@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-600 -600 1200 1200" width="1200" height="1200" fill="#02162a">
+<title>EED Lab</title>
+<defs>
+<clipPath id="letters"><circle r="488"/></clipPath>
+<clipPath id="spaces"><circle r="448"/></clipPath>
+</defs>
+<circle r="600"/>
+<circle r="578" fill="white"/>
+<circle r="566"/>
+<circle r="548" fill="white"/>
+<g clip-path="url(#letters)">
+<path d="M-500 -500H-180V500H-500Z M-128 -500H128V500H-128Z M180 -500H500V500H180Z"/>
+<g clip-path="url(#spaces)">
+<path fill="white" d="M-500 -500H-160V500H-500Z M-88 -500H150V500H-88Z M220 -500H500V500H220Z"/>
+<path d="M-460 -20H-220V20H-460Z M-100 -20H108V20H-100Z"/>
+</g></g></svg>
